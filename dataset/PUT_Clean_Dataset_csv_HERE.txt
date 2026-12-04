@@ -1,0 +1,3 @@
+Download "Clean_Dataset.csv" from Kaggle:
+https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction
+and place it in this folder (dataset/Clean_Dataset.csv).

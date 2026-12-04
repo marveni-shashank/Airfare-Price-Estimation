@@ -1,0 +1,36 @@
+{
+  "best_model": "Random Forest",
+  "n_rows_used": 297940,
+  "n_train": 238352,
+  "n_test": 59588,
+  "seed": 42,
+  "airlines": [
+    "AirAsia",
+    "Air_India",
+    "GO_FIRST",
+    "Indigo",
+    "SpiceJet",
+    "Vistara"
+  ],
+  "cities": [
+    "Bangalore",
+    "Chennai",
+    "Delhi",
+    "Hyderabad",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "classes": [
+    "Business",
+    "Economy"
+  ],
+  "duration_min": 0.83,
+  "duration_max": 49.83,
+  "days_left_min": 1,
+  "days_left_max": 49,
+  "best_scores": {
+    "MAE": 1479.2051813543717,
+    "RMSE": 2958.5893389936527,
+    "R2": 0.9829580391996963
+  }
+}
