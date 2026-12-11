@@ -1,3 +1,8 @@
+# Airfare Price Estimator
+
+🚀 Live Demo: [https://YOUR-STREAMLIT-APP-URL](https://airfare-price-estimation-ebbjvunmzsfxadboe2awdv.streamlit.app/)
+
+A machine learning project that predicts airfare prices.
 # Airfare Component Price Estimation Using Machine Learning
 
 Streamlit web app that estimates Indian domestic flight fares (Rs) with regression models.
